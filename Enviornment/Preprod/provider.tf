@@ -7,9 +7,9 @@ terraform {
 
   }
   backend "azurerm" {
-    resource_group_name  = "Noor_rg"
-    storage_account_name = "storagenoor"
-    container_name       = "nooreric"
+    resource_group_name  = "infra_rg"
+    storage_account_name = "infrasta"
+    container_name       = "infrastate"
     key                  = "tfstatelz"
 
 
